@@ -3111,6 +3111,16 @@ return {
       }
     },
     {
+      name = "rlGetPixelDataSize",
+      description = "Get pixel data size in bytes (image or texture)",
+      returnType = "int",
+      params = {
+        {type = "int", name = "width"},
+        {type = "int", name = "height"},
+        {type = "int", name = "format"}
+      }
+    },
+    {
       name = "rlGetPixelFormatName",
       description = "Get name string for pixel format",
       returnType = "const char *",
